@@ -13,12 +13,10 @@ The network is divided using VLANs for better performance, security, and managem
 * Inter-VLAN Routing
 * DHCP Configuration
 * Wireless Access Points
-* 
+  
 ## Network Topology
 
 ![Network Topology](NetworkTopology.png)
-
----
 
 ## IP Addressing
 
@@ -66,5 +64,6 @@ default-router 192.168.1.1
 
 * Cisco Packet Tracer
 
+## Credit
 
----
+Inspired by a YouTube networking tutorial. The implementation and setup were done by me.
